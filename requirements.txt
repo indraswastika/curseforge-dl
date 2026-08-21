@@ -1,0 +1,3 @@
+# CurseForge Downloader — runtime deps
+scrapling>=0.4.0
+curl-cffi>=0.7.0

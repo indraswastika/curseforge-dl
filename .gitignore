@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Downloads / test artifacts
+downloads/
+cli_test/
+*.zip
+*.package
+*.rar
+
+# Secrets (never commit)
+.env
+*.token
+
+# Bot (not part of the published standalone downloader)
+bot.py
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Legacy bot module (not part of standalone downloader)
+downloader.py
